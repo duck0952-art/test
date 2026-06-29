@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Phone Alert</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>아침 휴대폰 사용 알림</h1>
+    <p>이 웹 앱은 아침 시간에 페이지가 열리면 부모님에게 메시지 전송을 시도합니다.</p>
+
+    <label for="parentPhone">부모님 전화번호</label>
+    <input id="parentPhone" type="tel" placeholder="01012345678" />
+
+    <label for="alertMessage">알림 메시지</label>
+    <textarea id="alertMessage">아침에 휴대폰 사용이 감지되었습니다.</textarea>
+
+    <div class="button-row">
+      <button id="startButton">모니터링 시작</button>
+      <button id="stopButton">모니터링 중지</button>
+      <button id="testButton">테스트 메시지 보내기</button>
+    </div>
+
+    <div class="status" id="status"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
